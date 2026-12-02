@@ -1,28 +1,44 @@
-<h1 align="center">Hai, saya Ammul 👋</h1>
 <p align="center">
-  Mahasiswa Teknik Informatika @ Universitas Tadulako 🎓<br>
-  Suka membangun web app, peta interaktif, dan visualisasi algoritma
+  <img src="assets/banner.svg" alt="Ammul - Informatics Student" width="100%"/>
 </p>
 
-### 🚀 Yang sedang saya kerjakan
-- 🗺️ Visualisasi algoritma Dijkstra vs Greedy pada peta Kota Palu
-- 🏕️ SIPRAM: sistem informasi Pramuka berbasis web
-- 🎵 Sistem album musik dengan Node.js
-- 🌳 Analisis spasial (GIS) di Kota Palu
-
-### 🛠️ Tech Stack
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ammularridzyq-coder&show_icons=true&theme=tokyonight" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ammularridzyq-coder&layout=compact&theme=tokyonight" height="150" />
+  <a href="https://www.linkedin.com/in/muh-ammul-arridzyq-0ba777378"><img src="https://img.shields.io/badge/LinkedIn-0a0f1a?style=for-the-badge&logo=linkedin&logoColor=ff3b30" alt="LinkedIn"/></a>
+  <a href="https://instagram.com/ammularridzyq"><img src="https://img.shields.io/badge/Instagram-0a0f1a?style=for-the-badge&logo=instagram&logoColor=ff8a00" alt="Instagram"/></a>
+  <a href="https://github.com/ammularridzyq-coder?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0a0f1a?style=for-the-badge&logo=github&logoColor=ffd23f" alt="Repositories"/></a>
 </p>
 
-### 📫 Kontak
-Email: (isi jika mau) · LinkedIn: (isi jika mau)
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<img src="assets/whoami.svg" width="100%" alt="whoami"/>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<img src="assets/skills.svg" width="100%" alt="Skill load"/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-0a0f1a?style=for-the-badge&logo=html5&logoColor=ff3b30" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-0a0f1a?style=for-the-badge&logo=css3&logoColor=ff3b30" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-0a0f1a?style=for-the-badge&logo=javascript&logoColor=ffd23f" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Node.js-0a0f1a?style=for-the-badge&logo=nodedotjs&logoColor=ff8a00" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/MySQL-0a0f1a?style=for-the-badge&logo=mysql&logoColor=ff8a00" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Git-0a0f1a?style=for-the-badge&logo=git&logoColor=ff3b30" alt="Git"/>
+  <br/>
+  <img src="https://img.shields.io/badge/VS_Code-0a0f1a?style=for-the-badge&logo=visualstudiocode&logoColor=ff8a00" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/Postman-0a0f1a?style=for-the-badge&logo=postman&logoColor=ff3b30" alt="Postman"/>
+  <img src="https://img.shields.io/badge/Figma-0a0f1a?style=for-the-badge&logo=figma&logoColor=ffd23f" alt="Figma"/>
+  <img src="https://img.shields.io/badge/QGIS-0a0f1a?style=for-the-badge&logo=qgis&logoColor=ff8a00" alt="QGIS"/>
+  <img src="https://img.shields.io/badge/Leaflet-0a0f1a?style=for-the-badge&logo=leaflet&logoColor=ff3b30" alt="Leaflet"/>
+</p>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<img src="assets/projects.svg" width="100%" alt="Featured projects"/>
+
+<p align="center">
+  <a href="https://github.com/ammularridzyq-coder/greentech-bank">greentech-bank</a> ·
+  <a href="https://github.com/ammularridzyq-coder/SiHadir_ProjectRPL">SiHadir_ProjectRPL</a> ·
+  <a href="https://github.com/ammularridzyq-coder?tab=repositories">semua repository</a>
+</p>
+
+<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by"/>

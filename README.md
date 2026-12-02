@@ -33,6 +33,12 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
+<img src="assets/stats.svg" width="100%" alt="Ikhtisar Perjalanan"/>
+
+<img src="assets/contributions.svg" width="100%" alt="Rekam Jejak Kontribusi"/>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
 <img src="assets/projects.svg" width="100%" alt="Featured projects"/>
 
 <p align="center">

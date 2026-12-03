@@ -39,7 +39,19 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<img src="assets/projects.svg" width="100%" alt="Peta Jalan Enam Bulan"/>
+<img src="assets/roadmap-header.svg" width="100%" alt="Peta Jalan Enam Bulan"/>
+
+<img src="assets/bulan-1.svg" width="100%" alt="Bulan 1"/>
+
+<img src="assets/bulan-2.svg" width="100%" alt="Bulan 2"/>
+
+<img src="assets/bulan-3.svg" width="100%" alt="Bulan 3"/>
+
+<img src="assets/bulan-4.svg" width="100%" alt="Bulan 4"/>
+
+<img src="assets/bulan-5.svg" width="100%" alt="Bulan 5"/>
+
+<img src="assets/bulan-6.svg" width="100%" alt="Bulan 6"/>
 
 <p align="center">
   <a href="https://github.com/ammularridzyq-coder/greentech-bank">greentech-bank</a> ·

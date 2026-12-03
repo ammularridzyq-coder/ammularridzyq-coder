@@ -42,7 +42,9 @@
 <img src="assets/projects.svg" width="100%" alt="Peta Jalan Enam Bulan"/>
 
 <p align="center">
-  <a href="https://github.com/ammularridzyq-coder?tab=repositories">Lihat semua repository</a>
+  <a href="https://github.com/ammularridzyq-coder/greentech-bank">greentech-bank</a> ·
+  <a href="https://github.com/ammularridzyq-coder/SiHadir_ProjectRPL">SiHadir_ProjectRPL</a> ·
+  <a href="https://github.com/ammularridzyq-coder?tab=repositories">semua repository</a>
 </p>
 
 <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by"/>
